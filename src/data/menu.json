@@ -1,0 +1,356 @@
+{
+  "brand": {
+    "name": "U.CRUNCH",
+    "arabicName": "أنكل كرانش",
+    "whatsapp": "201222616457"
+  },
+  "categories": [
+    {
+      "id": "pizza",
+      "label": "بيتزا",
+      "english": "Pizza",
+      "items": [
+        {
+          "id": "margarita",
+          "name": "مارجريتا",
+          "sizes": {
+            "وسط": 100,
+            "كبير": 110
+          },
+          "tag": "كلاسيك",
+          "image": "/menu/pizza-cheese.webp"
+        },
+        {
+          "id": "mixed-cheese",
+          "name": "ميكس جبن",
+          "sizes": {
+            "وسط": 135,
+            "كبير": 150
+          },
+          "tag": "جبن سايح",
+          "image": "/menu/pizza-cheese.webp"
+        },
+        {
+          "id": "minced",
+          "name": "مفروم",
+          "sizes": {
+            "وسط": 165,
+            "كبير": 180
+          },
+          "image": "/menu/pizza-meat.webp"
+        },
+        {
+          "id": "sausage",
+          "name": "سجق",
+          "sizes": {
+            "وسط": 160,
+            "كبير": 175
+          },
+          "image": "/menu/pizza-meat.webp"
+        },
+        {
+          "id": "sausage-hotdog",
+          "name": "سوسيس",
+          "sizes": {
+            "وسط": 140,
+            "كبير": 160
+          },
+          "image": "/menu/pizza-meat.webp"
+        },
+        {
+          "id": "pepperoni",
+          "name": "بيبروني",
+          "sizes": {
+            "وسط": 160,
+            "كبير": 175
+          },
+          "image": "/menu/pizza-meat.webp"
+        },
+        {
+          "id": "pastrami-pizza",
+          "name": "بسطرمة",
+          "sizes": {
+            "وسط": 160,
+            "كبير": 180
+          },
+          "note": "متاحة بعد تأكيد صاحب المطعم",
+          "unconfirmed": true,
+          "image": "/menu/pizza-meat.webp"
+        },
+        {
+          "id": "mixed-meat",
+          "name": "ميكس لحوم",
+          "sizes": {
+            "وسط": 180,
+            "كبير": 195
+          },
+          "image": "/menu/pizza-meat.webp"
+        },
+        {
+          "id": "strips-pizza",
+          "name": "ستريبس",
+          "sizes": {
+            "وسط": 175,
+            "كبير": 190
+          },
+          "image": "/menu/pizza-chicken.webp"
+        },
+        {
+          "id": "chicken-pizza",
+          "name": "فراخ",
+          "sizes": {
+            "وسط": 160,
+            "كبير": 185
+          },
+          "image": "/menu/pizza-chicken.webp"
+        },
+        {
+          "id": "mixed-chicken-pizza",
+          "name": "ميكس فراخ",
+          "sizes": {
+            "وسط": 175,
+            "كبير": 190
+          },
+          "image": "/menu/pizza-chicken.webp"
+        },
+        {
+          "id": "tuna",
+          "name": "تونة",
+          "sizes": {
+            "وسط": 155,
+            "كبير": 175
+          },
+          "image": "/menu/pizza-tuna.webp"
+        }
+      ]
+    },
+    {
+      "id": "crepe",
+      "label": "كريب",
+      "english": "Crepe",
+      "items": [
+        {
+          "id": "fries-crepe",
+          "name": "بطاطس",
+          "price": 45,
+          "tag": "الأكتر طلباً",
+          "image": "/menu/crepe-fries.webp"
+        },
+        {
+          "id": "cheese-crepe",
+          "name": "ميكس جبن",
+          "price": 60,
+          "image": "/menu/crepe-mix.webp"
+        },
+        {
+          "id": "minced-crepe",
+          "name": "مفروم",
+          "price": 85,
+          "image": "/menu/crepe-meat.webp"
+        },
+        {
+          "id": "sausage-crepe",
+          "name": "سجق",
+          "price": 80,
+          "image": "/menu/crepe-meat.webp"
+        },
+        {
+          "id": "hotdog-crepe",
+          "name": "سوسيس",
+          "price": 70,
+          "image": "/menu/crepe-meat.webp"
+        },
+        {
+          "id": "pastrami-crepe",
+          "name": "بسطرمة",
+          "price": 90,
+          "image": "/menu/crepe-meat.webp"
+        },
+        {
+          "id": "mixed-meat-crepe",
+          "name": "ميكس لحوم",
+          "price": 100,
+          "image": "/menu/crepe-meat.webp"
+        },
+        {
+          "id": "chicken-crepe",
+          "name": "فراخ",
+          "price": 90,
+          "image": "/menu/crepe-chicken.webp"
+        },
+        {
+          "id": "strips-crepe",
+          "name": "ستريبس",
+          "price": 95,
+          "image": "/menu/crepe-chicken.webp"
+        },
+        {
+          "id": "pane-crepe",
+          "name": "بانيه",
+          "price": 85,
+          "image": "/menu/crepe-chicken.webp"
+        },
+        {
+          "id": "turkey-crepe",
+          "name": "رومي",
+          "price": 95,
+          "image": "/menu/crepe-meat.webp"
+        },
+        {
+          "id": "mixed-chicken-crepe",
+          "name": "ميكس فراخ",
+          "price": 95,
+          "image": "/menu/crepe-chicken.webp"
+        },
+        {
+          "id": "burger-crepe",
+          "name": "برجر",
+          "price": 80,
+          "image": "/menu/crepe-mix.webp"
+        }
+      ]
+    },
+    {
+      "id": "burger",
+      "label": "برجر",
+      "english": "Burger",
+      "items": [
+        {
+          "id": "beef-burger",
+          "name": "برجر لحمة",
+          "price": 90,
+          "image": "/menu/burger-beef.webp"
+        },
+        {
+          "id": "chicken-burger",
+          "name": "برجر فراخ",
+          "price": 85,
+          "image": "/menu/burger-chicken.webp"
+        },
+        {
+          "id": "jalapeno-burger",
+          "name": "برجر هالبينو",
+          "price": 95,
+          "note": "الإملاء المطبوع: مالبينو",
+          "image": "/menu/burger-chicken.webp"
+        },
+        {
+          "id": "zinger-ranch",
+          "name": "زنجر رانش",
+          "price": 100,
+          "image": "/menu/burger-chicken.webp"
+        }
+      ]
+    },
+    {
+      "id": "syrian",
+      "label": "سوري",
+      "english": "Syrian",
+      "items": [
+        {
+          "id": "syrian-fries",
+          "name": "بطاطس",
+          "price": 25,
+          "image": "/menu/fries-pack.webp"
+        },
+        {
+          "id": "syrian-mozzarella",
+          "name": "بطاطس موزاريلا",
+          "price": 30,
+          "image": "/menu/fries-pack.webp"
+        },
+        {
+          "id": "liver",
+          "name": "كبدة",
+          "price": 45,
+          "image": "/menu/syrian-liver.webp"
+        },
+        {
+          "id": "syrian-sausage",
+          "name": "سجق",
+          "price": 50,
+          "image": "/menu/syrian-sandwich.webp"
+        },
+        {
+          "id": "syrian-strips",
+          "name": "ستريبس",
+          "price": 70,
+          "image": "/menu/syrian-sandwich.webp"
+        },
+        {
+          "id": "syrian-minced",
+          "name": "مفروم",
+          "price": 70,
+          "image": "/menu/syrian-sandwich.webp"
+        },
+        {
+          "id": "syrian-mixed-meat",
+          "name": "ميكس لحوم",
+          "price": 85,
+          "image": "/menu/syrian-sandwich.webp"
+        },
+        {
+          "id": "syrian-chicken",
+          "name": "فراخ",
+          "price": 80,
+          "image": "/menu/syrian-sandwich.webp"
+        },
+        {
+          "id": "syrian-pane",
+          "name": "بانيه",
+          "price": 60,
+          "image": "/menu/syrian-sandwich.webp"
+        },
+        {
+          "id": "syrian-mixed-chicken",
+          "name": "ميكس فراخ",
+          "price": 95,
+          "image": "/menu/syrian-sandwich.webp"
+        },
+        {
+          "id": "syrian-burger",
+          "name": "برجر",
+          "price": 60,
+          "image": "/menu/syrian-sandwich.webp"
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "label": "إضافات",
+      "english": "Extras",
+      "items": [
+        {
+          "id": "fries-box",
+          "name": "باكيت بطاطس",
+          "price": 15,
+          "image": "/menu/fries-pack.webp"
+        },
+        {
+          "id": "cheddar-fries",
+          "name": "باكيت بطاطس شيدر",
+          "price": 25,
+          "image": "/menu/fries-pack.webp"
+        },
+        {
+          "id": "stuffed-crust",
+          "name": "حشو أطراف",
+          "price": 30,
+          "image": "/menu/extras.webp"
+        },
+        {
+          "id": "cheddar",
+          "name": "شيدر",
+          "price": 10,
+          "image": "/menu/extras.webp"
+        },
+        {
+          "id": "toumaya",
+          "name": "توميه",
+          "price": 10,
+          "image": "/menu/extras.webp"
+        }
+      ]
+    }
+  ]
+}
